@@ -1,0 +1,3 @@
+Ilustrasi alat di img berasal dari Everkinetic (https://github.com/everkinetic/data),
+lisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), dipotong dan digabung.
+Pengecualian: lateral.png, rear.png, hip.png, dan legpress1.png digambar khusus untuk aplikasi ini.
